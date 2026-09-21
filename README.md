@@ -1,329 +1,86 @@
-# Nextil Group — Phishing Awareness Simulator
+<div align="center">
+  <img src="./assets/cover.svg" alt="Phishing Awareness Simulator, projeto de sensibilização em segurança digital" width="100%">
+  <br><br>
+  <img src="https://img.shields.io/badge/DOMÍNIO-SECURITY%20AWARENESS-60A5FA?style=flat-square&labelColor=132338" alt="Sensibilização">
+  <img src="https://img.shields.io/badge/FORMATO-DEMO%20%2B%20DOCUMENTAÇÃO-34D399?style=flat-square&labelColor=132338" alt="Demonstração e documentação">
+  <img src="https://img.shields.io/badge/CÓDIGO-NÃO%20PUBLICADO-94A3B8?style=flat-square&labelColor=132338" alt="Código não publicado">
+  <h3>Treinar o olhar antes de confiar numa mensagem.</h3>
+  <p><a href="#demonstração">Ver demonstração</a> · <a href="#conceito-de-formação">Conceito</a> · <a href="#âmbito-do-repositório">O que está publicado</a></p>
+</div>
 
-> Plataforma interna de sensibilização e treino contra phishing, engenharia social e comunicações digitais suspeitas.
+## Porque desenvolvi este conceito
 
-<p align="center">
-  <img src="./demo.gif" alt="Demonstração do Phishing Awareness Simulator" width="900">
-</p>
+O **Phishing Awareness Simulator** apresenta uma abordagem à formação em segurança digital baseada em **cenários de comunicação simulados**. A ideia é permitir que uma pessoa observe uma mensagem, identifique sinais de alerta e receba feedback que ajude a compreender a decisão.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Next.js-14-black?style=for-the-badge&logo=nextdotjs" alt="Next.js">
-  <img src="https://img.shields.io/badge/React-TypeScript-3178C6?style=for-the-badge&logo=react" alt="React TypeScript">
-  <img src="https://img.shields.io/badge/Supabase-Backend-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase">
-  <img src="https://img.shields.io/badge/Tailwind-CSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
-</p>
+O projeto foi documentado para um contexto organizacional e usa referências visuais a ambientes de comunicação familiares. O objetivo pedagógico é promover atenção a pedidos inesperados, remetentes, links e contexto, em vez de depender apenas de uma lista de regras decoradas.
 
----
+<table><tr>
+<td width="50%" valign="top"><h3>01 · Reconhecer</h3><p>Apresentar uma mensagem fictícia numa interface familiar.</p></td>
+<td width="50%" valign="top"><h3>02 · Questionar</h3><p>Observar remetente, urgência, pedidos e destino de links.</p></td>
+</tr><tr>
+<td valign="top"><h3>03 · Decidir</h3><p>Registar a avaliação do cenário proposto.</p></td>
+<td valign="top"><h3>04 · Aprender</h3><p>Explicar os sinais que justificam a resposta e os cuidados aplicáveis.</p></td>
+</tr></table>
 
-## 📌 Visão geral
+## Demonstração
 
-O **Phishing Awareness Simulator** é uma plataforma web desenvolvida para treinar colaboradores na identificação de comunicações suspeitas em ambientes realistas, como **Outlook**, **Microsoft Teams** e **WhatsApp**.
+<p align="center"><img src="./demo.gif" alt="Demonstração visual do Phishing Awareness Simulator" width="900"></p>
 
-A plataforma permite criar salas de formação, associar casos por dificuldade, acompanhar respostas, medir desempenho e consultar estatísticas por utilizador, sala e pergunta.
+O GIF acima é o material de demonstração incluído no repositório. Mostra a apresentação visual do conceito; não representa uma instalação que possa ser executada a partir dos ficheiros aqui publicados.
 
-O objetivo é melhorar a cultura de segurança digital da organização através de simulações controladas, educativas e sem risco real para os utilizadores.
+## Conceito de formação
 
----
+<img src="./assets/flow.svg" alt="Cenário simulado, observação de sinais, resposta do formando e feedback" width="100%">
 
-## 🎯 Objetivo do projeto
+### Três contextos previstos
 
-Este projeto foi criado para ajudar equipas e organizações a responder a perguntas como:
+| Ambiente simulado | O que o exercício pretende trabalhar |
+| :--- | :--- |
+| Email com interface inspirada em Outlook | Remetente, assunto, anexos e páginas de destino. |
+| Mensagens com interface inspirada em Teams | Confiança entre colegas, contexto profissional e pedidos inesperados. |
+| Mensagens com interface inspirada em WhatsApp | Números desconhecidos, urgência e pedidos por mensagem. |
 
-- Quem identificou corretamente tentativas de phishing?
-- Que utilizadores precisam de reforço?
-- Que equipas apresentam maior risco perante engenharia social?
-- Que sinais de alerta são mais ignorados?
-- Que tipologias são mais difíceis: Outlook, Teams ou WhatsApp?
-- Como evolui o desempenho dos utilizadores ao longo da formação?
+**Estas são descrições do projeto**, não uma promessa de que o repositório contém as interfaces de terceiros ou uma versão executável de cada cenário.
 
----
+### Estrutura funcional descrita
 
-## 🧩 Funcionalidades principais
+| Área | Conceito documentado |
+| :--- | :--- |
+| Salas | Organização da formação em grupos ou campanhas com aprovação de participantes. |
+| Casos | Banco de perguntas por tema e dificuldade. |
+| Reforço | Possibilidade de voltar a avaliar um cenário após feedback. |
+| Estatísticas | Resumo de resultados por pessoa, pergunta e sala. |
+| Administração | Gestão do conteúdo e dos acessos prevista na documentação original. |
 
-### 👥 Utilizadores
+Na especificação original, os grupos de dificuldade tinham **5, 6 e 7 casos**, respetivamente. Estes valores descrevem a organização pretendida e podem evoluir com o projeto.
 
-- Registo e login de utilizadores.
-- Entrada em salas através de código.
-- Aprovação manual pelo administrador.
-- Página inicial com salas aprovadas.
-- Avatar ou foto de perfil.
-- Progresso individual por sala.
-- Sistema de pontos.
-- Nível global do utilizador.
+## Âmbito do repositório
 
----
+> [!IMPORTANT]
+> Nesta versão do repositório estão publicados **README, GIF de demonstração e recursos gráficos**. Não estão publicados o frontend, o backend, a base de dados, scripts de deploy ou um ambiente de demonstração interativo. Por isso, não existe um comando de instalação ou um link funcional para experimentar a aplicação a partir deste repositório.
 
-### 🏫 Salas de formação
+~~~text
+Phishing-Awareness-Simulator/
+├── README.md        Apresentação do conceito e documentação
+├── demo.gif         Demonstração visual
+└── assets/
+    ├── cover.svg    Capa do projeto
+    └── flow.svg     Percurso pedagógico
+~~~
 
-Cada sala representa uma campanha, equipa, grupo ou nível de formação.
+### Tecnologias previstas
 
-O administrador pode configurar:
+A documentação anterior identifica **Next.js, React, TypeScript, Tailwind CSS e Supabase** como tecnologias do projeto. Sem o código-fonte no repositório, não é possível confirmar dependências, versões, configuração ou estado do deploy a partir destes ficheiros.
 
-- Nome da sala.
-- Código único de entrada.
-- Dificuldade da sala.
-- Cor e visual do cartão.
-- Imagem ou thumbnail personalizada.
-- Texto da capa.
-- Estado ativo ou inativo.
-- Modo Reforço.
-- Perguntas associadas à sala.
+## Privacidade e utilização responsável
 
-As salas usam quantidades diferentes de casos conforme a dificuldade:
+Uma plataforma de sensibilização deve usar casos fictícios, gerir dados de participação com regras claras e evitar recolher passwords ou códigos reais durante o treino. Os materiais aqui apresentados destinam-se a explicar um cenário educativo e não a representar serviços oficiais das plataformas citadas.
 
-| Dificuldade | Total de casos |
-|---|---:|
-| Fácil | 5 |
-| Médio | 6 |
-| Difícil | 7 |
+## Próximos passos
 
-Cada sala mostra apenas perguntas da sua própria dificuldade.
+- Documentar um percurso de formação completo com casos fictícios.
+- Acrescentar capturas de ecrã explicadas e contexto de cada demonstração.
+- Preparar uma versão de código publicável, caso exista autorização e seja possível remover informação organizacional sensível.
+- Definir critérios de acessibilidade e privacidade para uma implementação distribuível.
 
----
-
-## 🧠 Banco de perguntas
-
-O painel de administração inclui um banco de perguntas/casos editável.
-
-Cada pergunta pode conter:
-
-- Código interno.
-- Tipologia.
-- Dificuldade.
-- Título.
-- Remetente.
-- Email ou handle.
-- Relação com o utilizador.
-- Prioridade.
-- Pontuação.
-- Resposta correta.
-- Assunto.
-- Mensagem ou conteúdo.
-- URL falsa.
-- Texto do botão ou link.
-- Sinais de alerta.
-- Explicação simples.
-- Explicação técnica.
-- Recomendação.
-
-O administrador pode criar, editar e apagar perguntas através de um popup dedicado.
-
----
-
-## 🧪 Tipologias de simulação
-
-A plataforma suporta diferentes ambientes de comunicação para aproximar a experiência de situações reais do dia a dia.
-
-### Outlook
-
-Casos apresentados como emails recebidos num ambiente visual semelhante a um desktop.
-
-Fluxo típico:
-
-1. O utilizador abre o caso.
-2. Surge um ambiente tipo **window/desktop**.
-3. Aparece uma notificação estilo Outlook.
-4. O ícone Outlook mostra uma badge de nova mensagem.
-5. Ao clicar, abre uma interface semelhante ao Outlook.
-6. O utilizador analisa o email e responde.
-
-Alguns casos podem abrir um mini site simulado, como uma página falsa estilo Microsoft 365 / Nextil Group.
-
----
-
-### Microsoft Teams
-
-Casos apresentados como conversas simuladas no Teams.
-
-Fluxo típico:
-
-1. O utilizador abre o caso.
-2. Surge o ambiente desktop.
-3. Aparece uma notificação do Teams.
-4. O ícone Teams mostra uma badge de nova mensagem.
-5. Ao clicar, abre uma interface estilo Microsoft Teams.
-6. O utilizador avalia a conversa e responde.
-
----
-
-### WhatsApp
-
-Casos destinados a simular mensagens curtas e engenharia social através de aplicações de chat.
-
-Exemplos de cenários:
-
-- Pedido de códigos de verificação.
-- Números desconhecidos.
-- Falsos colegas.
-- Transferências urgentes.
-- Pedidos financeiros.
-- Links suspeitos.
-
----
-
-## 🚩 Sinais de alerta
-
-Cada caso pode ter sinais de alerta associados através de um seletor visual.
-
-Exemplos:
-
-- Urgência.
-- Domínio estranho.
-- Pedido de password.
-- Pedido de dados de acesso.
-- Imitação de marca.
-- Erro ortográfico.
-- Link encurtado.
-- Remetente desconhecido.
-- Anexo suspeito.
-- Linguagem emocional.
-- Pedido financeiro.
-- Código de verificação.
-- Download suspeito.
-- Atualização falsa.
-- Fatura inesperada.
-- Convite suspeito.
-- Pedido de IBAN.
-
----
-
-## 🔁 Modo Reforço
-
-O **Modo Reforço** permite transformar uma sala numa experiência de treino.
-
-Quando está ativo:
-
-- Se o utilizador errar, aparece um aviso para manter a calma e tentar novamente.
-- Existe um bloqueio temporário de 6 segundos antes de nova tentativa.
-- Se o utilizador acertar, a pergunta fica concluída e bloqueada.
-
-Quando está desligado:
-
-- O utilizador responde apenas uma vez por pergunta.
-
-Este modo permite criar salas de avaliação ou salas de aprendizagem, conforme o objetivo da formação.
-
----
-
-## 🏆 Pontuação e níveis
-
-Cada pergunta tem uma pontuação configurável.
-
-O nível do utilizador é calculado com base nos pontos globais acumulados.
-
-| Nível | Pontos |
-|---|---:|
-| Nível 1 | 0–39 |
-| Nível 2 | 40–79 |
-| Nível 3 | 80–119 |
-| Nível 4 | 120+ |
-
-No simulador aparecem:
-
-- Pontos totais.
-- Nível atual.
-- Progresso da sala.
-- Botão para sair da sala.
-
----
-
-## 📊 Estatísticas
-
-O sistema guarda e apresenta estatísticas detalhadas.
-
-### Por utilizador
-
-- Pontos.
-- Nível.
-- Total de tentativas.
-- Respostas certas.
-- Respostas erradas.
-- Taxa de acerto.
-- Salas em que participou.
-- Histórico de respostas.
-
-### Por sala
-
-- Utilizadores aprovados.
-- Pedidos pendentes.
-- Utilizadores removidos ou em histórico.
-- Total de tentativas.
-- Acertos e erros.
-- Taxa média de acerto.
-- Perguntas respondidas.
-- Desempenho por utilizador.
-
-Mesmo que um utilizador saia de uma sala ou seja removido pelo administrador, o histórico de respostas continua disponível nas estatísticas.
-
----
-
-## 🛡️ Painel de administração
-
-O administrador consegue gerir toda a plataforma através de um painel dedicado.
-
-Funcionalidades disponíveis:
-
-- Criar salas.
-- Editar salas.
-- Ativar ou desativar salas.
-- Apagar salas.
-- Pesquisar salas.
-- Escolher perguntas por sala.
-- Gerir banco de perguntas.
-- Aprovar ou recusar utilizadores.
-- Remover utilizadores de salas.
-- Aplicar timeout.
-- Consultar estatísticas.
-- Gerir perfis de utilizador.
-- Aceder a funções ROOT.
-
----
-
-## 🔐 Área ROOT
-
-A área ROOT é protegida por uma password adicional e permite ações sensíveis.
-
-Funcionalidades ROOT:
-
-- Alterar nome do utilizador.
-- Alterar username.
-- Alterar foto/avatar.
-- Resetar password.
-- Adicionar ou remover utilizador de salas.
-- Alterar estado do utilizador em salas.
-- Apagar utilizador.
-- Exportar dados do utilizador em PDF antes da eliminação.
-
-Ao apagar uma conta, o sistema pode exportar um PDF com:
-
-- Salas onde o utilizador esteve.
-- Estado em cada sala.
-- Pontos.
-- Nível.
-- Acertos.
-- Erros.
-- Tentativas.
-- Respostas por pergunta.
-
-Depois da eliminação, o username fica disponível para nova utilização.
-
----
-
-## 🧱 Tecnologias utilizadas
-
-- **Next.js** — framework React para frontend e backend.
-- **React** — construção da interface.
-- **TypeScript** — tipagem e robustez do código.
-- **Tailwind CSS** — estilização da interface.
-- **Supabase** — base de dados e armazenamento de dados.
-- **Vercel-ready** — preparado para publicação online.
-
----
-
-## 🚀 Deploy recomendado
-
-A arquitetura recomendada é:
-
-```text
-Next.js → Vercel
-Base de dados → Supabase
+<div align="center"><br><sub>Projeto documentado por <a href="https://github.com/NexysT">Carlos Pereira / NexysT</a> · Segurança digital e aprendizagem</sub></div>
