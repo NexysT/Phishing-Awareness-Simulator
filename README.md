@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/cover-mobile.svg">
-  <img src="./assets/cover.svg" alt="Phishing Awareness Simulator — NexysT. Security awareness." width="100%">
+  <img src="./assets/cover.svg" alt="Phishing Awareness Simulator, NexysT. Security awareness." width="100%">
 </picture>
 
 
